@@ -1,5 +1,5 @@
 Log-file of program ./dymosim
-(generated: Tue Sep 30 11:31:48 2025)
+(generated: Tue Nov 17 18:11:16 2026)
 
 dymosim started
 ... "URDFModelica.Examples.GenericRobotModel.GenericRobot_Visualization2" simulating
@@ -12,14 +12,14 @@ Integration started at T = 0 using integration method DASSL
 Integration terminated successfully at T = 25
   WARNING: You have many time events. This is probably due to fast sampling.
   Enable logging of event in Simulation/Setup/Debug/Events during simulation
-   CPU-time for integration                : 0.105 seconds
-   CPU-time for one grid interval          : 0.105 milliseconds
-   CPU-time for initialization             : 0.003 seconds
-   Number of result points                 : 3005
+   CPU-time for integration                : 0.134 seconds
+   CPU-time for one grid interval          : 0.134 milliseconds
+   CPU-time for initialization             : 0.024 seconds
+   Number of result points                 : 5501
    Number of grid points                   : 1001
    Number of accepted steps                : 76
    Number of f-evaluations (dynamics)      : 76
-   Number of crossing function evaluations : 3076
+   Number of crossing function evaluations : 5572
    Number of Jacobian-evaluations          : 71
    Number of model time events             : 2500
    Number of input time events             : 0

@@ -16,6 +16,8 @@ The results of these simulations are saved in this repository. Following the sam
 
 The first set of reference results for library version 0.3.3 was created in September 2025 on a Windows 11 machine with Dymola 2024x.
 
+The second set of reference results for library version 0.4.0 was created in November 2026 on a Windows 11 machine with Dymola 2026x.
+
 ## Contact
 Antoine Pignède [@afxp](https://github.com/afxp)<br>
 Carsten Oldemeyer [@CarstenOldemeyer](https://github.com/CarstenOldemeyer)<br>

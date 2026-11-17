@@ -1,5 +1,5 @@
 Log-file of program ./dymosim
-(generated: Tue Sep 30 11:32:23 2025)
+(generated: Tue Nov 17 18:11:49 2026)
 
 dymosim started
 ... "URDFModelica.Examples.Physics_Wheels.PhysicsTest" simulating
@@ -9,54 +9,72 @@ dymosim started
 Integration started at T = 0 using integration method DASSL
 (DAE multi-step solver (dassl/dasslrt of Petzold modified by Dassault Systemes))
 Warning: The following was detected at time: 0.3287695943691484
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.3544905281526837
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.3544905281526837
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.6066227959547206
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.6577039962187952
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 1.001037217575446
   Joint position over high limit
-  Failed condition:  not physicsRun.physics.gripper_extension.posLimitHigh.y
+With: phi=-4.0388301904223e-39
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.3452475585071807
+  Joint position over high limit
+With: phi=-1.6880915005771e-24
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.3544905280740376
+  Joint position over high limit
+With: phi=-4.3446087017102e-26
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.6066227964364352
+  Joint position over high limit
+With: phi=-1.361233163512e-26
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.6149938869627225
+  Joint position over high limit
+With: phi=-3.4993098181171e-27
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.6526927795162334
+  Joint position over high limit
+With: phi=-1.484202311467e-28
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.6577039975292979
+  Joint position over high limit
+With: phi=-2.6232426121494e-26
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 1.001037217580762
+  Joint position over low limit
+With: s=1.0000000000002e-10
+  Failed condition: physicsRun.physics.gripper_extension.jointLimitCheck.jointAngle <= 0.0
 
 Warning: The following was detected at time: 11.49644329592426
-  Joint position over high limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitHigh.y
+  Joint position over low limit
+With: phi=0.548
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle <= 0.548
 
-Warning: The following was detected at time: 11.49644329698176
-  Joint position over high limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitHigh.y
+Warning: The following was detected at time: 11.49644329697601
+  Joint position over low limit
+With: phi=0.5480000001
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle <= 0.548
 
 
 Integration terminated successfully at T = 25
-   CPU-time for integration                : 2.21 seconds
-   CPU-time for one grid interval          : 2.21 milliseconds
-   CPU-time for initialization             : 0.027 seconds
+   CPU-time for integration                : 2.65 seconds
+   CPU-time for one grid interval          : 2.65 milliseconds
+   CPU-time for initialization             : 0.023 seconds
    Number of result points                 : 1175
    Number of grid points                   : 1001
    Number of accepted steps                : 2045
    Number of f-evaluations (dynamics)      : 3674
-   Number of crossing function evaluations : 3559
+   Number of crossing function evaluations : 3557
    Number of Jacobian-evaluations          : 856
    Number of model time events             : 3
    Number of input time events             : 0
    Number of state events                  : 85
    Number of step events                   : 0
    Minimum integration stepsize            : 3.64e-09
-   Maximum integration stepsize            : 0.475
+   Maximum integration stepsize            : 0.476
    Maximum integration order               : 5
 Calling terminal section
 ... "dsfinal.txt" creating (final states)

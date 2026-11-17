@@ -1,5 +1,5 @@
 Log-file of program ./dymosim
-(generated: Tue Sep 30 11:33:05 2025)
+(generated: Tue Nov 17 18:12:27 2026)
 
 dymosim started
 ... "URDFModelica.Examples_Visualization2.Physics.PhysicsTest" simulating
@@ -8,285 +8,335 @@ dymosim started
 
 Integration started at T = 0 using integration method DASSL
 (DAE multi-step solver (dassl/dasslrt of Petzold modified by Dassault Systemes))
-Warning: The following was detected at time: 0.01
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.02
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.04
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.04
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
 Warning: The following was detected at time: 0.06
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-4.6433473058748e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.06
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.09
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.07000000000000001
+  Joint position over high limit
+With: phi=-2.5058848547926e-38
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.1
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-6.5646719812623e-39
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.11
+  Joint position over high limit
+With: phi=-2.6911597384965e-39
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.13
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.0476515500339e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.13
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.16
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.14
+  Joint position over high limit
+With: phi=-3.0875609261939e-39
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.16
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.0541716412749e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.17
+  Joint position over high limit
+With: phi=-9.629916075921e-39
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.18
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-8.7518006049143e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.19
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.22
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.2
+  Joint position over high limit
+With: phi=-4.688175921504e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.24
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-2.5488136014871e-38
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.24
+  Joint position over high limit
+With: phi=-5.1731543804183e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.26
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-5.5839885197907e-39
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.27
+  Joint position over high limit
+With: phi=-2.1582010068905e-38
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.28
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-3.5151005298369e-40
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.28
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.29
+  Joint position over high limit
+With: phi=-4.6763146855052e-39
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.31
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.3
+  Joint position over high limit
+With: phi=-2.1547403916189e-38
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.36
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.36
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.38
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.3727084915578528
+  Joint position over high limit
+With: phi=-3.7352272340474e-30
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.38
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-4.0686624473151e-31
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.4
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-2.3530712252697e-32
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.4
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.0176967146667e-32
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.43
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.42
+  Joint position over high limit
+With: phi=-8.2225916305832e-34
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.43
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.42
+  Joint position over high limit
+With: phi=-6.0020989851663e-35
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.44
+  Joint position over high limit
+With: phi=-1.1926830436883e-35
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.45
+  Joint position over high limit
+With: phi=-4.6350950616662e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.46
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.9280215737649e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.46
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.47
+  Joint position over high limit
+With: phi=-8.6372416814201e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.49
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.49
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.51
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.5
+  Joint position over high limit
+With: phi=-1.4533617729526e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.52
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-8.2061933303337e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.55
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.52
+  Joint position over high limit
+With: phi=-8.7350012200018e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.5700000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.54
+  Joint position over high limit
+With: phi=-3.8105709238572e-37
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.5700000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.54
+  Joint position over high limit
+With: phi=-2.7970276911888e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.5600000000000001
+  Joint position over high limit
+With: phi=-1.9980855432697e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.59
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-3.0717360691118e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.6000000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.59
+  Joint position over high limit
+With: phi=-2.1939641414854e-36
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.63
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-9.2071394494876e-37
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.66
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.67
+  Joint position over high limit
+With: phi=-6.0008592132919e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.6900000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.67
+  Joint position over high limit
+With: phi=-5.9306087750461e-38
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.69872775521494
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.7000000000000001
+  Joint position over high limit
+With: phi=-1.2469339125877e-34
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.71
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.72
+  Joint position over high limit
+With: phi=-1.4582369215402e-28
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.73
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
-
-Warning: The following was detected at time: 0.74
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.3353926632935e-29
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.75
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-2.9996685513198e-32
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.76
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.75
+  Joint position over high limit
+With: phi=-1.7771413059731e-31
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.77
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.0779777961575e-33
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.79
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.78
+  Joint position over high limit
+With: phi=-2.7597649759959e-34
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.8
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-1.1436439738291e-35
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.8100000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.8
+  Joint position over high limit
+With: phi=-3.1389489396092e-35
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.84
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.8200000000000001
+  Joint position over high limit
+With: phi=-1.9101446558439e-37
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.8500000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.8300000000000001
+  Joint position over high limit
+With: phi=-9.1038547059486e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.87
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.8686562245957428
+  Joint position over high limit
+With: phi=-1.4819838318897e-36
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.88
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-2.6296698495011e-27
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.88
+  Joint position over high limit
+With: phi=-1.1213080073959e-27
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.9
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-5.364514717225e-30
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.92
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.91
+  Joint position over high limit
+With: phi=-6.9477814766497e-33
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
-Warning: The following was detected at time: 0.9500000000000001
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+Warning: The following was detected at time: 0.93
+  Joint position over high limit
+With: phi=-1.1928360932683e-30
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.96
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-2.4810012679256e-29
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 0.98
+  Joint position over high limit
+With: phi=-1.5478631430679e-30
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 0.99
-  Joint position over low limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitLow.y
+  Joint position over high limit
+With: phi=-8.2208834759409e-32
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle >= 0.0
 
 Warning: The following was detected at time: 1
+  Joint position over high limit
+With: phi=-4.3252503128297e-32
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle >= 0.0
+
+Warning: The following was detected at time: 1.001029290653867
   Joint position over low limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitLow.y
+With: s=1.0000000016871e-10
+  Failed condition: physicsRun.physics.gripper_extension.jointLimitCheck.jointAngle <= 0.0
 
-Warning: The following was detected at time: 1.001029291824115
-  Joint position over high limit
-  Failed condition:  not physicsRun.physics.gripper_extension.posLimitHigh.y
+Warning: The following was detected at time: 11.49644329592425
+  Joint position over low limit
+With: phi=0.548
+  Failed condition: physicsRun.physics.right_gripper_joint.jointLimitCheck.jointAngle <= 0.548
 
-Warning: The following was detected at time: 11.49644329592426
-  Joint position over high limit
-  Failed condition:  not physicsRun.physics.right_gripper_joint.posLimitHigh.y
-
-Warning: The following was detected at time: 11.49644329697602
-  Joint position over high limit
-  Failed condition:  not physicsRun.physics.left_gripper_joint.posLimitHigh.y
+Warning: The following was detected at time: 11.49644329697601
+  Joint position over low limit
+With: phi=0.5480000001
+  Failed condition: physicsRun.physics.left_gripper_joint.jointLimitCheck.jointAngle <= 0.548
 
 
 Integration terminated successfully at T = 25
   WARNING: You have many time events. This is probably due to fast sampling.
   Enable logging of event in Simulation/Setup/Debug/Events during simulation
-   CPU-time for integration                : 3.31 seconds
-   CPU-time for one grid interval          : 3.31 milliseconds
-   CPU-time for initialization             : 0.02 seconds
-   Number of result points                 : 3194
+   CPU-time for integration                : 7.4 seconds
+   CPU-time for one grid interval          : 7.4 milliseconds
+   CPU-time for initialization             : 0.027 seconds
+   Number of result points                 : 5525
    Number of grid points                   : 1001
-   Number of accepted steps                : 3092
-   Number of f-evaluations (dynamics)      : 4790
-   Number of crossing function evaluations : 6192
-   Number of Jacobian-evaluations          : 1753
+   Number of accepted steps                : 3004
+   Number of f-evaluations (dynamics)      : 4646
+   Number of crossing function evaluations : 8511
+   Number of Jacobian-evaluations          : 1672
    Number of model time events             : 2500
    Number of input time events             : 0
-   Number of state events                  : 13
+   Number of state events                  : 12
    Number of step events                   : 0
    Minimum integration stepsize            : 2.55e-09
-   Maximum integration stepsize            : 0.546
+   Maximum integration stepsize            : 1.29
    Maximum integration order               : 5
 Calling terminal section
 ... "dsfinal.txt" creating (final states)
